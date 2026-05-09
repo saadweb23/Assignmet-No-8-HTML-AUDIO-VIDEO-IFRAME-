@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video | Audio | Iframe</title>
+  </head>
+  <body>
+    <!-- title -->
+    <h1>Video</h1>
+
+    <hr />
+
+    <br />
+    <!-- subtile with attributes -->
+    <h3>(MP4 Format)Video With  Attribute</h3>
+
+    <video
+      controls
+      preload="none"
+      poster="images/images.jpg"
+      width="500px"
+      height="400px"
+    >
+      <source src="./assets/23355-334950213_medium.mp4" type="video/mp4" />
+    </video>
+
+    <br />
+    <br />
+
+    <h3>(WEBM Format)Video With  Attributes</h3>
+
+    <video controls preload="metadata" loop width="500px" height="400px">
+      <source src="./assets/sample-30s-360p.webm" type="video/webm" />
+    </video>
+
+    <hr />
+
+    <hr />
+
+    <br />
+
+    <!-- title of audio section -->
+
+    <h1>Audio file with .mp3</h1>
+
+    <hr />
+    <!-- audio with controls, Preload, and loop -->
+
+    <audio controls preload="metadata" loop>
+      <source
+        src="./assets/pwlpl-the-fierce-roar-of-a-lion-powerful-wild-animal-sound-effect-444192.mp3"
+        type="audio/mp3"
+      />
+    </audio>
+
+    <br />
+
+    <h1>Audio file with .ogg</h1>
+
+    <hr />
+
+    <audio controls preload="metadata" loop>
+      <source src="./assets/sample-1.ogg" type="audio/ogg" />
+    </audio>
+
+    <hr />
+
+    <br />
+
+    <!-- iframe with map -->
+
+    <h1>Iframe With Map</h1>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7241.629560814377!2d67.05253909231644!3d24.83600699837753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33c3767f6e0d5%3A0x116bafec316c508!2sPhase%202%20Defence%20Housing%20Authority%2C%20Karachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1778317164553!5m2!1sen!2s"
+      width="600"
+      height="450"
+      style="border: 1"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+    <br />
+
+    <hr />
+
+    <br />
+
+    <h1>Iframe with Youtube vidoes</h1>
+
+    <!-- iframe for YouTube video -->
+
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/SQ3m4BjRu4s?si=GCnqYCymnbxxkIZX"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </body>
+</html>
